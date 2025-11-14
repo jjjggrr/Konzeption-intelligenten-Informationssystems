@@ -1,0 +1,6 @@
+
+=== Retrieval Benchmark Summary ===
+
+BM25     | Recall@5: 0.375 | MRR@10: 0.630 | AvgRank: 2.78
+Dense    | Recall@5: 0.450 | MRR@10: 0.807 | AvgRank: 1.56
+Hybrid   | Recall@5: 0.525 | MRR@10: 0.659 | AvgRank: 1.95

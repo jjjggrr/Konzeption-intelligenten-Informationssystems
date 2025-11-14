@@ -1,0 +1,145 @@
+response;responseNumbers;reference;referenceNumbers;MatchPercent;MatchedCount;UnmatchedReferenceNumbers
+"The top 5 cost drivers for the Customer Service business unit in FY25, based on actual IT costs, are primarily driven by IT services:
+
+1.  **ALM / Dev Collaboration:** $1,546,505.20
+2.  **Enterprise Data Platform:** $1,393,600.6
+3.  **HCM Platform:** $1,186,216.83
+4.  **Intranet / Portal:** $1,129,849.14
+5.  **ERP Procurement Platform:** $946,825.64
+
+While specific applications also contribute to costs, the services listed above represent the highest aggregated expenditures for the Customer Service business unit in FY25.
+
+*Note: Information regarding year-over-year changes and root causes for cost differences cannot be determined from the provided data.*";[5.0, 25.0, 1.0, 1546505.2, 2.0, 1393600.6, 3.0, 1186216.83, 4.0, 1129849.14, 5.0, 946825.64, 25.0];"The top 5 cost drivers for the Customer Service business unit in FY are: ALM / Dev Collaboration 1,546,505.202; Enterprise Data Platform 1,393,600.595; HCM Platform 1,186,216.825; Intranet / Portal 1,129,849.136; ERP Procurement Platform 946,825.638";[5.0, 1546505.202, 1393600.595, 1186216.825, 1129849.136, 946825.638];100,0;6 out of 6;[]
+Total IT costs for the Manufacturing unit in FY24 are $11,279,186.12.;[24.0, 11279186.12];Total cost of the Manufacturing unit in FY24 was 11,279,186.118;[24.0, 11279186.118];100,0;2 out of 2;[]
+"Total IT spending for the Finance organization increased from FY24 to FY25.
+
+*   **FY24 Total IT Spending:** $16,748,080.32
+*   **FY25 Total IT Spending:** $17,000,194.28
+
+This represents an increase of **$252,113,96**, or approximately **1.5%**, from FY24 to FY25.";[24.0, 25.0, 24.0, 16748080.32, 25.0, 17000194.28, 25211396.0, 1.5, 24.0, 25.0];The Finance Organisation spent 16,748,080.32 in FY24 and 17,000,194.281 in FY25;[16748080.32, 24.0, 17000194.281, 25.0];100,0;4 out of 4;[]
+"In FY25, the **Procurement** business unit had the highest total IT costs, amounting to **17,163,702.35**.
+
+While the specific root cause for Procurement's top position in FY25 is not explicitly detailed, contextual documents indicate a general 5.00% price increase for Microsoft 365 licenses in FY25 due to vendor adjustments. Additionally, the Procurement unit utilizes SAP S/4HANA, which in FY24 focused on stability and operational excellence with its cost structure aligned to a global vendor framework agreement.";[25.0, 17163702.35, 25.0, 5.0, 365.0, 25.0, 4.0, 24.0];The Procurement Business Unit had the highest cost with 17,163,702.347;[17163702.347];100,0;1 out of 1;[]
+"The main IT cost drivers for the HR organization in FY25 are:
+
+1.  **Applications Tower:** This is the dominant cost category, accounting for approximately **$11.26 million** of the total IT spend.
+2.  **RUN Costs:** Over 99% of HR's IT spend in FY25, totaling approximately **$16.83 million**, is allocated to ""RUN"" activities, indicating a primary focus on maintaining existing systems rather than new projects or enhancements.
+3.  **Top Services:** The most significant individual service cost drivers are:
+    *   **ALM / Dev Collaboration:** ~$1.93 million
+    *   **Enterprise Data Platform:** ~$1.74 million
+    *   **HCM Platform:** ~$1.48 million
+    *   **Intranet / Portal:** ~$1.39 million
+    *   **ERP Procurement Platform:** ~$1.18 million
+    *   **Identity & Access Mgmt:** ~$1.17 million
+    *   **Collaboration:** ~$1.14 million
+
+**Year-over-Year Changes and Root Causes:**
+
+*   **Microsoft 365 related services (e.g., Collaboration, Intranet/Portal):** Costs for these services may have increased by **5.00%** in FY25 compared to FY24. This change is attributed to vendor pricing adjustments or a new license model for Microsoft 365.
+*   **ERP Procurement Platform:** The cost structure for this platform is aligned with a global vendor framework agreement. Any cost changes are likely driven by the terms of this agreement rather than major feature additions or internal changes.
+*   A substantial portion of the HR IT spend (approximately $16.83 million) is currently categorized as **""Unassigned IT Project,""** which aligns with the high ""RUN"" cost. This indicates a lack of granular project-level cost allocation for operational expenses.";[25.0, 1.0, 11.26, 2.0, 99.0, 25.0, 16.83, 3.0, 1.93, 1.74, 1.48, 1.39, 1.18, 1.17, 1.14, 365.0, 5.0, 25.0, 24.0, 365.0, 16.83, 11260000.0, 16830000.0, 1930000.0, 1740000.0, 1480000.0, 1390000.0, 1180000.0, 1170000.0, 1140000.0, 16830000.0];"The main cost drivers for the HR organisations in FY25 are: Applications 11,268,715.455; Security 1,890,875.282; Workplace 1,735,542.496; Hosting / Compute 1,691,662.181; Network 247,194.479; Change 80,576.07";[25.0, 11268715.455, 1890875.282, 1735542.496, 1691662.181, 247194.479, 80576.07];14,285714285714285;1 out of 7;[11268715.455, 1890875.282, 1735542.496, 1691662.181, 247194.479, 80576.07]
+"Total IT costs for the Marketing unit (Sales & Marketing) increased from FY24 to FY25.
+
+*   **FY24 Total IT Costs:** $13,549,852.13
+*   **FY25 Total IT Costs:** $13,725,013.27
+*   **Change:** An increase of $175,161.14
+*   **Percentage Change:** A 1.29% increase";[24.0, 25.0, 24.0, 13549852.13, 25.0, 13725013.27, 175161.14, 1.29];The IT costs from the Marketing Unit increased from 13,549,852.133 in FY24 to 13,725,013.274 in FY25;[13549852.133, 24.0, 13725013.274, 25.0];100,0;4 out of 4;[]
+"The top 3 applications by cost for the Procurement unit in FY25 are:
+
+1.  **Snowflake Data Cloud**: \$870,691.96
+2.  **Enterprise Data Lake**: \$869,486.28
+3.  **Microsoft SharePoint Online**: \$865,391.80";[3.0, 25.0, 1.0, 870691.96, 2.0, 869486.28, 3.0, 865391.8];"Top 3 applications for the Procurement business unit in FY25: Snowflake Data Cloud 870,691.957; Enterprise Data Lake 869,486.28;  Microsoft SharePoint Online 865,391.799";[3.0, 25.0, 870691.957, 869486.28, 865391.799];100,0;5 out of 5;[]
+"The total IT spending for the Research & Development (R&D) unit in FY25 is **7,472,680.95**.
+
+**Analysis:**
+*   **Top Cost Drivers & Root Causes:** While the overall IT landscape in FY25 includes a 5.00% price increase for Microsoft 365 (due to vendor pricing adjustment or new license model), the specific impact of this on R&D's total IT spending cannot be determined from the provided data. No other specific top cost drivers for R&D's IT spending are identified.
+*   **Year-over-Year Changes:** Comparative data for R&D's IT spending in FY24 is not available, therefore, year-over-year changes for the R&D unit's total IT spending cannot be calculated.";[25.0, 7472680.95, 25.0, 5.0, 365.0, 24.0];The total IT spending for the Research and Development unit in FY25 was 7,472,680.947.;[25.0, 7472680.947];100,0;2 out of 2;[]
+"Here are the total IT costs per business unit for FY24:
+
+**Total IT Costs per Business Unit (FY24)**
+
+| Business Unit             | Total IT Cost (EUR) |
+| :------------------------ | :------------------ |
+| Procurement               | 16,926,415.86       |
+| Corporate                 | 16,846,861.73       |
+| IT & Digital              | 16,756,609.94       |
+| Finance & Controlling     | 16,748,080.32       |
+| Human Resources           | 16,725,690.89       |
+| Sales & Marketing         | 13,549,852.13       |
+| Customer Services         | 13,492,265.47       |
+| Manufacturing Operations  | 11,279,186.12       |
+| Supply Chain & Logistics  | 9,894,030.29        |
+| Research & Development    | 7,304,306.85        |
+| **Grand Total**           | **139,523,299.80**  |
+
+**Analysis:**
+
+*   **Top Cost Drivers (FY24):** Procurement, Corporate, IT & Digital, Finance & Controlling, and Human Resources are the top five business units by IT spend, each incurring over €16.7 million in FY24. Procurement leads with the highest cost at €16.93 million.
+*   **Year-over-Year Changes:** The provided data only includes FY24 costs, so year-over-year changes cannot be determined.
+*   **Root Causes for Cost Differences:** The provided context documents do not offer specific reasons for the cost differences between business units in FY24. One document notes that SAP S/4HANA Finance focused on stability and operational excellence in FY24 with minor performance optimizations and aligned cost structure, suggesting no major new cost drivers from that system. Another document mentions a +5.00% price change for Microsoft 365 in FY25 compared to FY24, which is relevant for future analysis but does not explain FY24 differences.";[24.0, 24.0, 16926415.86, 16846861.73, 16756609.94, 16748080.32, 16725690.89, 13549852.13, 13492265.47, 11279186.12, 9894030.29, 7304306.85, 139523299.8, 24.0, 16.7, 24.0, 16.93, 24.0, 24.0, 4.0, 24.0, 5.0, 365.0, 25.0, 24.0, 24.0, 16700000.0, 16930000.0];"In FY24, the total IT costs per business unit were as follows: Procurement 16,926,415.855; Corporate 16,846,861.726; IT & Digital 16,756,609.937; Finance & Controlling 16,748,080.32; Human Resources 16,725,690.895; Sales & Marketing 13,549,852.133; Customer Services 13,492,265.474; Manufacturing Operations 11,279,186.118; Supply Chain & Logistics 9,894,030.293; and Research & Development 7,304,306.852.";[24.0, 16926415.855, 16846861.726, 16756609.937, 16748080.32, 16725690.895, 13549852.133, 13492265.474, 11279186.118, 9894030.293, 7304306.852];100,0;11 out of 11;[]
+In FY25, the IT costs for Corporate were $17,034,694.04, while Finance & Controlling's IT costs were $17,000,194.28. Corporate's IT costs were marginally higher than Finance & Controlling by approximately $34,500.;[25.0, 17034694.04, 17000194.28, 34500.0];In FY25, the Corporate unit had IT costs of 17,034,694.035, while the Finance & Controlling unit spent 17,000,194.281.;[25.0, 17034694.035, 17000194.281];100,0;3 out of 3;[]
+"The total cost of Microsoft 365 in FY25 was **4,707,291.69**.
+
+This cost reflects a 5.00% price increase compared to FY24, attributed to vendor pricing adjustments or a new license model. The billing currency for Microsoft 365 is EUR.";[365.0, 25.0, 4707291.69, 5.0, 24.0, 365.0];The total cost of Microsoft 365 in FY25 was 4,707,291.688.;[365.0, 25.0, 4707291.688];100,0;3 out of 3;[]
+"Microsoft Teams costs increased by **15.45%** from FY24 to FY25, rising from **€4,085,368.58** in FY24 to **€4,716,886.72** in FY25, an absolute increase of **€631,518.14**.
+
+The primary cost driver identified is a **5.00% vendor pricing adjustment** compared to FY24, attributed to a vendor pricing adjustment or a new license model. Given that the pricing basis is per user per month, the total cost increase exceeding the 5% vendor price change suggests an additional increase in the number of users or a shift to higher-tier licenses.";[15.45, 24.0, 25.0, 4085368.58, 24.0, 4716886.72, 25.0, 631518.14, 5.0, 24.0, 5.0];The cost of Microsoft Teams increased from 4,085,368.576 in FY24 to 4,716,886.717 in FY25.;[4085368.576, 24.0, 4716886.717, 25.0];100,0;4 out of 4;[]
+"SAP ERP Platform costs for Corporate decreased slightly by $5,565.78, from $2,258,812.64 in FY24 to $2,253,246.86 in FY25.
+
+**Key Changes by Platform:**
+*   **ERP Procurement Platform:** Decreased by $2,893.11 (from $1,187,874.01 to $1,184,980.90).
+*   **ERP Sales Platform:** Decreased by $2,565.60 (from $577,149.46 to $574,583.86).
+*   **ERP Finance Platform:** Decreased by $107.07 (from $493,789.17 to $493,682.10).
+
+**Top Cost Drivers:**
+In both fiscal years, the **ERP Procurement Platform** remained the largest cost driver, followed by the ERP Sales Platform and ERP Finance Platform.
+
+**Root Causes:**
+The provided contextual documents pertain to the ""Palo Alto Security Platform"" and do not offer insights into the cost changes for the SAP ERP Platform. Therefore, specific root causes for these minor cost decreases cannot be identified from the given information.";[5565.78, 2258812.64, 24.0, 2253246.86, 25.0, 2893.11, 1187874.01, 1184980.9, 2565.6, 577149.46, 574583.86, 107.07, 493789.17, 493682.1];For the Corporate business unit, ERP Procurement Platform costs decreased slightly from 1,187,874.006 in FY24 to 1,184,980.896 in FY25. The ERP Finance Platform costs remained constant with 493,789.168 in FY24 to 493,682.103 in FY25, while the ERP Sales Platform decreased from 577,149.456 in FY24 to 574,583.856 in FY25.;[1187874.006, 24.0, 1184980.896, 25.0, 493789.168, 24.0, 493682.103, 25.0, 577149.456, 24.0, 574583.856, 25.0];100,0;12 out of 12;[]
+Total spending on Jira Software in FY25 was $5,333,048.26.;[25.0, 5333048.26];The total spending on Jira Software in FY25 was 5,333,048.258.;[25.0, 5333048.258];100,0;2 out of 2;[]
+"The 3 most expensive services for the United States in FY25 are:
+
+1.  **ALM / Dev Collaboration**: $1,543,182.00
+2.  **Intranet / Portal**: $1,391,457.17
+3.  **Enterprise Data Platform**: $1,389,348.47";[3.0, 25.0, 1.0, 1543182.0, 2.0, 1391457.17, 3.0, 1389348.47];The three most expensive services in FY25 for the United States are ALM / Dev Collaboration 1,543,182.002, Intranet / Portal 1,391,457.172, Enterprise Data Platform 1,389,348.47;[25.0, 1543182.002, 1391457.172, 1389348.47];100,0;4 out of 4;[]
+"ServiceNow license costs for the IT unit are projected to decrease slightly from FY24 to FY25.
+
+*   **FY24 Cost:** $486,371.19
+*   **FY25 Cost:** $482,639.17";[24.0, 25.0, 24.0, 486371.19, 25.0, 482639.17];For the IT unit, ServiceNow license costs were 486,371.189 in FY24 and slightly decreased to 482,639.167 in FY25.;[486371.189, 24.0, 482639.167, 25.0];100,0;4 out of 4;[]
+The most expensive Microsoft App in FY25 is **Microsoft SharePoint Online**, with an actual cost of **7,196,287.57**.;[25.0, 7196287.57];The most expensive Microsoft application in FY25 was Microsoft SharePoint Online, with total costs of 7,196,287.571.;[25.0, 7196287.571];100,0;2 out of 2;[]
+The total ServiceNow Platform costs for the Finance organization in FY25 were **$484,973.63**.;[25.0, 484973.63];The total ServiceNow Platform costs for the Finance organization in FY25 amounted to 484,973.625.;[25.0, 484973.625];100,0;2 out of 2;[]
+Spending on Snowflake was **$7,214,861.20 in FY25** compared to **$7,217,537.54 in FY24**. This represents a slight decrease of $2,676.34 (0.04%) in FY25.;[7214861.2, 25.0, 7217537.54, 24.0, 2676.34, 0.04, 25.0];Spending on Snowflake was 7,217,537.538 in FY24 and slightly decreased to 7,214,861.2 in FY25.;[7217537.538, 24.0, 7214861.2, 25.0];100,0;4 out of 4;[]
+IT spending on the Oracle Database Platform for FY25 is **$6,677,959.08**.;[25.0, 6677959.08];The total IT spending on the Oracle Database Platform in FY25 was 6,677,959.079.;[25.0, 6677959.079];100,0;2 out of 2;[]
+"Here is the total IT cost by country for FY25:
+
+| Country         | Total IT Cost (FY25) |
+| :-------------- | :------------------- |
+| GERMANY         | €20,341,512.58       |
+| ITALY           | €15,260,385.23       |
+| UNITED STATES   | €14,942,322.75       |
+| MEXICO          | €14,281,530.20       |
+| BRAZIL          | €14,273,245.88       |
+| CANADA          | €12,285,466.91       |
+| FRANCE          | €11,764,300.35       |
+| NETHERLANDS     | €11,763,073.66       |
+| POLAND          | €11,115,188.91       |
+| SPAIN           | €10,963,862.03       |
+| CHINA           | €2,870,746.89        |
+| ARGENTINA       | €1,428,923.19        |
+
+**Analysis:**
+
+*   **Top Cost Drivers:** Germany, Italy, and the United States are the top three countries by IT cost in FY25.
+*   **Year-over-Year Changes:** A significant cost driver identified for FY25 is a **5.00% price increase for Microsoft 365** compared to FY24, due to vendor pricing adjustments or a new license model. This increase is billed in EUR, which could particularly impact Eurozone countries like Germany, Italy, France, Netherlands, Poland, and Spain.
+*   **Root Causes for Cost Differences:** While the Microsoft 365 price increase is a general factor, the specific cost differences between countries (e.g., Germany being significantly higher than Italy, or the US being higher than Canada) are not explicitly detailed in the provided documents. These differences likely stem from variations in user count, IT infrastructure scale, local vendor contracts, and specific project initiatives within each country. The SAP S/4HANA Procurement costs for FY24 were aligned with a global vendor framework, suggesting a stable cost structure for that service, but no specific FY25 changes or country-level impacts are mentioned.";[25.0, 25.0, 20341512.58, 15260385.23, 14942322.75, 14281530.2, 14273245.88, 12285466.91, 11764300.35, 11763073.66, 11115188.91, 10963862.03, 2870746.89, 1428923.19, 25.0, 25.0, 5.0, 365.0, 24.0, 365.0, 4.0, 24.0, 25.0];"In FY25, total IT costs by country were as follows: Germany 20,341,512.585; Italy 15,260,385.228; United States 14,942,322.751; Mexico 14,281,530.195; Brazil 14,273,245.879; Canada 12,285,466.909; France 11,764,300.349; Netherlands 11,763,073.657; Poland 11,115,188.911; Spain 10,963,862.034; China 2,870,746.887; and Argentina 1,428,923.186.";[25.0, 20341512.585, 15260385.228, 14942322.751, 14281530.195, 14273245.879, 12285466.909, 11764300.349, 11763073.657, 11115188.911, 10963862.034, 2870746.887, 1428923.186];100,0;13 out of 13;[]
+Germany had the highest IT spending in FY25, with an actual cost of 20,341,512.58.;[25.0, 20341512.58];Germany had the highest IT spending in FY25, totaling 20,341,512.585.;[25.0, 20341512.585];100,0;2 out of 2;[]
+"In FY25, Germany's IT spending is projected to be **$20,341,512.58**, which is significantly higher than the United States' projected spending of **$14,942,322.75**. Germany's IT costs are approximately 36.1% greater than those of the United States.
+
+**Key Cost Drivers & Year-over-Year Changes:**
+*   **Microsoft 365:** A notable cost driver for FY25 is a **5.00% price increase** for Microsoft 365 compared to FY24. This adjustment is attributed to vendor pricing changes or new license models.
+*   **SAP S/4HANA Procurement:** For FY24, SAP S/4HANA Procurement costs remained stable with no major feature additions or significant changes to the cost structure, which was aligned with a global vendor framework agreement. No specific changes for FY25 are indicated in the provided context for this area.
+
+**Root Causes for Cost Differences:**
+While the Microsoft 365 price increase is a general trend, the provided documents do not offer specific root causes for the substantial difference in total IT spending between Germany and the United States. Further analysis would be required to understand factors such as user base, specific project portfolios, or local market conditions contributing to this disparity.";[25.0, 20341512.58, 14942322.75, 36.1, 365.0, 25.0, 5.0, 365.0, 24.0, 4.0, 24.0, 4.0, 25.0, 365.0];In FY25, Germany spent 20,341,512.585 on IT, while the United States spent 14,942,322.751.;[25.0, 20341512.585, 14942322.751];100,0;3 out of 3;[]
+The total cost for the Europe (EMEA) region in FY25 is **81,208,322.76**.;[25.0, 81208322.76];The total IT cost for the Europe region in FY25 was 81,208,322.764.;[25.0, 81208322.764];100,0;2 out of 2;[]
+Total IT costs for the United States increased from **$14,765,239.78** in FY24 to **$14,942,322.75** in FY25, representing an increase of **$177,082.97**.;[14765239.78, 24.0, 14942322.75, 25.0, 177082.97];Total IT costs for the United States increased from 14,765,239.781 in FY24 to 14,942,322.751 in FY25.;[14765239.781, 24.0, 14942322.751, 25.0];100,0;4 out of 4;[]

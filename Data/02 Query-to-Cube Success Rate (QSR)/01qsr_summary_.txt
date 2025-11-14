@@ -1,0 +1,5 @@
+
+=== QSR Summary (20251106_223941) ===
+Valid Syntax Rate:  100.0%
+Schema Match Rate:  100.0%
+Execution Success:  100.0%

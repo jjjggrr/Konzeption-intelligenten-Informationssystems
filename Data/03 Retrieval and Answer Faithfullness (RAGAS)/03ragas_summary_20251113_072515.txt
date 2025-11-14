@@ -1,0 +1,6 @@
+
+=== RAGAS Reevaluation (Local, 20251113_072515) ===
+Faithfulness:       0.720
+Answer Relevancy:   0.841
+Context Precision:  0.320
+Context Recall:     0.536
